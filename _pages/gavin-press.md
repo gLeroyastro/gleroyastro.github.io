@@ -53,6 +53,11 @@ author_profile: true
         <h3><a href="https://cosmos.astro.caltech.edu/news/90" target="_blank" rel="noopener noreferrer">Illuminating the invisible: the COSMOS-Web dark-matter map <span aria-hidden="true">↗</span></a></h3>
         <p>Accessible background on the research, its scientific legacy and the collaboration behind the map.</p>
       </article>
+      <article class="gavin-press-card">
+        <p class="gavin-press-meta">PBS SPACE TIME · YOUTUBE · 2026</p>
+        <h3><a href="https://www.youtube.com/watch?v=sQUILVdbo4Y" target="_blank" rel="noopener noreferrer">We Mapped the Invisible Universe. Something Doesn't Add Up. <span aria-hidden="true">↗</span></a></h3>
+        <p>A video explainer on our JWST dark-matter map and what it means for our picture of dark matter.</p>
+      </article>
     </div>
   </section>
 
